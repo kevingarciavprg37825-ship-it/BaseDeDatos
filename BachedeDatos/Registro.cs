@@ -28,5 +28,33 @@ namespace BachedeDatos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Button2Click(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void DataGridView1CellContentClick(object sender, DataGridViewCellEventArgs e)
+		{
+			
+		}
+		
+		void RegistroLoad(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void Button3Click(object sender, EventArgs e)
+		{
+			MessageBox.Show("Deseas eliminar el producto");
+			
+		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Consultor c = new Consultor();
+			c.Show();
+			this.Hide();
+		}
 	}
 }

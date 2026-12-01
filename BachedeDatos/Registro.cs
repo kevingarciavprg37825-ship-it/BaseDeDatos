@@ -52,7 +52,9 @@ namespace BachedeDatos
 		
 		void Button1Click(object sender, EventArgs e)
 		{
-			
+			Consultor c = new Consultor();
+			c.Show();
+			this.Hide();
 		}
 	}
 }

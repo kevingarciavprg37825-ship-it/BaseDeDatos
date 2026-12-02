@@ -51,7 +51,7 @@ namespace BachedeDatos
 			this.lblclave.Size = new System.Drawing.Size(136, 48);
 			this.lblclave.TabIndex = 0;
 			this.lblclave.Text = "clave:";
-			this.lblclave.Click += new System.EventHandler(this.Label1Click);
+//			this.lblclave.Click += new System.EventHandler(this.Label1Click);
 			// 
 			// txtclave
 			// 
@@ -59,7 +59,7 @@ namespace BachedeDatos
 			this.txtclave.Name = "txtclave";
 			this.txtclave.Size = new System.Drawing.Size(176, 20);
 			this.txtclave.TabIndex = 1;
-			this.txtclave.TextChanged += new System.EventHandler(this.TextBox1TextChanged);
+//			this.txtclave.TextChanged += new System.EventHandler(this.TextBox1TextChanged);
 			// 
 			// lblnombre
 			// 
@@ -68,7 +68,7 @@ namespace BachedeDatos
 			this.lblnombre.Size = new System.Drawing.Size(132, 38);
 			this.lblnombre.TabIndex = 2;
 			this.lblnombre.Text = "nombre:";
-			this.lblnombre.Click += new System.EventHandler(this.LblnombreClick);
+//			this.lblnombre.Click += new System.EventHandler(this.LblnombreClick);
 			// 
 			// txtnombre
 			// 
@@ -76,7 +76,7 @@ namespace BachedeDatos
 			this.txtnombre.Name = "txtnombre";
 			this.txtnombre.Size = new System.Drawing.Size(176, 20);
 			this.txtnombre.TabIndex = 3;
-			this.txtnombre.TextChanged += new System.EventHandler(this.TextBox2TextChanged);
+//			this.txtnombre.TextChanged += new System.EventHandler(this.TextBox2TextChanged);
 			// 
 			// lblprecio
 			// 
@@ -92,7 +92,7 @@ namespace BachedeDatos
 			this.txtprecio.Name = "txtprecio";
 			this.txtprecio.Size = new System.Drawing.Size(176, 20);
 			this.txtprecio.TabIndex = 5;
-			this.txtprecio.TextChanged += new System.EventHandler(this.TextBox3TextChanged);
+//			this.txtprecio.TextChanged += new System.EventHandler(this.TextBox3TextChanged);
 			// 
 			// Consultor
 			// 
@@ -108,7 +108,7 @@ namespace BachedeDatos
 			this.Controls.Add(this.lblclave);
 			this.Name = "Consultor";
 			this.Text = "Consultor";
-			this.Load += new System.EventHandler(this.ConsultorLoad);
+//			this.Load += new System.EventHandler(this.ConsultorLoad);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
